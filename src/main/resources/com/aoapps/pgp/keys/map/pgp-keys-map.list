@@ -205,3 +205,6 @@ org.apache.xmlbeans:xmlbeans:[5.4.0,) = 0x6FFE44D6F720907EDBD75D84258E7A9DC34904
 
 # Used by mysql-connector-j-26.10.0
 com.mysql:mysql-connector-j:[26.10.0,) = 0xAC0DEC49536DBA0E75C27D56E3BA60ACAC1A05AE
+
+# key revoked and public key is not available
+com.stripe:stripe-java = !0x13A4324B0B93CA280A36CBFD0D50EC67EBBEE268

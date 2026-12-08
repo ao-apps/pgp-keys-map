@@ -37,7 +37,7 @@ along with pgp-keys-map.  If not, see <https://www.gnu.org/licenses/>.
     shortTitle="Changelog"
     tocLevels="1"
     datePublished="2021-07-08T19:12:26-05:00"
-    dateModified="2026-12-05T18:50:37Z"
+    dateModified="2026-12-08T09:57:50Z"
   >
     <c:set var="latestRelease" value="1.17.0" />
     <c:if test="${
@@ -51,7 +51,11 @@ along with pgp-keys-map.  If not, see <https://www.gnu.org/licenses/>.
         groupId="@{project.groupId}"
         artifactId="@{documented.artifactId}"
         scmUrl="@{project.scm.url}"
-      />
+      >
+        <ul>
+          <li><pre>com.stripe:stripe-java:jar:34.2.0 PGP key 0x13A4324B0B93CA280A36CBFD0D50EC67EBBEE268 has been revoked and public key is not available</pre></li>
+        </ul>
+      </changelog:release>
     </c:if>
 
     <changelog:release
