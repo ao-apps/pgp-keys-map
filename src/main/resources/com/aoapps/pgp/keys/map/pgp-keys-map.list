@@ -210,3 +210,6 @@ com.mysql:mysql-connector-j:[26.10.0,) = 0xAC0DEC49536DBA0E75C27D56E3BA60ACAC1A0
 com.stripe:stripe-java = !0x13A4324B0B93CA280A36CBFD0D50EC67EBBEE268
 # New key now
 com.stripe:stripe-java:[35.0.0,) = 0x03292DAC25EB16DC880CF29E4911C7DE5E8C3D53
+
+# Used by org.apache.poi:*:6.0.1
+org.apache.poi:*:[6.0.1,) = 0xC21529BDB53D8156AD38E508597D6B4302040951
