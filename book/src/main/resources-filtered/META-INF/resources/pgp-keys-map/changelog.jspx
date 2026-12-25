@@ -37,7 +37,7 @@ along with pgp-keys-map.  If not, see <https://www.gnu.org/licenses/>.
     shortTitle="Changelog"
     tocLevels="1"
     datePublished="2021-07-08T19:12:26-05:00"
-    dateModified="2026-12-08T10:33:50Z"
+    dateModified="2026-12-25T09:35:43Z"
   >
     <c:set var="latestRelease" value="1.18.0" />
     <c:if test="${
@@ -51,7 +51,14 @@ along with pgp-keys-map.  If not, see <https://www.gnu.org/licenses/>.
         groupId="@{project.groupId}"
         artifactId="@{documented.artifactId}"
         scmUrl="@{project.scm.url}"
-      />
+      >
+        <ul>
+          <li>
+            Added the new PGP key for <ao:a href="https://central.sonatype.com/artifact/com.stripe/stripe-java/35.0.0">stripe-java-35.0.0</ao:a>.
+            The previous signing key has been revoked.
+          </li>
+        </ul>
+      </changelog:release>
     </c:if>
 
     <changelog:release
